@@ -1,0 +1,51 @@
+
+# Python virtual environments
+.venv/
+.venv_new/
+venv/
+env/
+
+# Python generated files
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# Generated planning outputs
+outputs/
+outputs_*/
+output/
+output_*/
+
+# Generated validation results
+validation_v9/
+deep_validation/
+deep_validation_run*/
+stress_*/
+replan_demo/
+
+# Execution logs
+*.log
+
+# Confidential SAP input data
+data/*
+!data/.gitkeep
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# macOS generated files
+.DS_Store
+__MACOSX/
+._*
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Temporary Excel files
+~$*.xlsx
+~$*.xls
