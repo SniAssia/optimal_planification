@@ -1,0 +1,58 @@
+{
+  "headcounts": {
+    "ME": 6,
+    "EL": 4
+  },
+  "slot_minutes": 60,
+  "start_stride_minutes": 60,
+  "calendar_days": 21,
+  "planning_days": 21,
+  "planning_start": "2026-12-21",
+  "backend": "cp-sat",
+  "synthetic_availability": false,
+  "initial_planning_only": false,
+  "schedule_generated": true,
+  "approval_status": "DRAFT_REQUIRES_ENGINEER_VALIDATION",
+  "as_of": "2026-12-22 12:00",
+  "history_assumed": false,
+  "selected_ots": 5,
+  "operations": 5,
+  "hard_violations": 0,
+  "max_daily_rate": 0.5,
+  "changes": {},
+  "affected": [],
+  "newly_available_candidates": [],
+  "started": [
+    "done",
+    "mandatory",
+    "ongoing"
+  ],
+  "protected": [
+    "affected",
+    "done",
+    "fixed",
+    "mandatory",
+    "ongoing"
+  ],
+  "fixed": [
+    "affected",
+    "done",
+    "fixed",
+    "mandatory",
+    "ongoing"
+  ],
+  "movable": [],
+  "baseline_objective": -1.363350404005918,
+  "best_objective": -1.363350404005918,
+  "trace": [],
+  "objective_components": {
+    "useful": -0.8333333333333334,
+    "under": 2.1199999999999997,
+    "orange": 0.0,
+    "priority": -2.2534653465346532,
+    "occupation": 0.1724137931034483,
+    "span": 0.08620689655172414,
+    "stability": -0.6551724137931034
+  },
+  "global_optimality_proven": false
+}

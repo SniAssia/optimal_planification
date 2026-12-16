@@ -1,0 +1,3 @@
+installation_prefix,change,start,finish,slots
+KS02-SA-FSEC-A,1->0,2026-12-23 00:00,2026-12-24 00:00,24
+KS02-SA-FSEC-B,0->1,2026-12-23 00:00,2026-12-24 00:00,24

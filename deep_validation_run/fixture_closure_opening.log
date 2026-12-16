@@ -1,0 +1,16 @@
+Initial feasible plan: 6 OTs, 6 operations, objective=-1.40822806
+LNS 01 priority: free=2 OPTIMAL, accepted=True, best=-1.48559235, OTs=6, 0.842s
+LNS 02 center: free=2 OPTIMAL, accepted=False, best=-1.48559235, OTs=6, 0.151s
+LNS 03 installation: free=2 OPTIMAL, accepted=False, best=-1.48559235, OTs=6, 0.138s
+LNS 04 time_window: free=2 OPTIMAL, accepted=False, best=-1.48559235, OTs=6, 0.143s
+LNS 05 underloaded: free=2 OPTIMAL, accepted=False, best=-1.48559235, OTs=6, 0.142s
+{
+  "selected_ots": 6,
+  "changes": {
+    "MOVED": 1,
+    "ADDED": 1
+  },
+  "hard_violations": 0,
+  "max_daily_rate": 0.5,
+  "approval_status": "DRAFT_REQUIRES_ENGINEER_VALIDATION"
+}

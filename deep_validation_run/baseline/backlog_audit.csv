@@ -1,0 +1,636 @@
+ot,remaining_operations,status,reason
+4000734267,1,VALID_INPUT,
+4000774056,1,DATA_QUALITY,Invalid installation prefix
+4000852366,1,DATA_QUALITY,Invalid installation prefix
+4000854999,1,VALID_INPUT,
+4000927075,1,VALID_INPUT,
+4000263052,1,VALID_INPUT,
+4316510,1,VALID_INPUT,
+4001261345,1,VALID_INPUT,
+4001388040,1,VALID_INPUT,
+4001454766,1,VALID_INPUT,
+4002150942,1,VALID_INPUT,
+4002289568,1,VALID_INPUT,
+4002289572,1,VALID_INPUT,
+4002360511,1,VALID_INPUT,
+4002442128,1,VALID_INPUT,
+4002442129,1,VALID_INPUT,
+4002457535,1,VALID_INPUT,
+4002523138,1,VALID_INPUT,
+4002539078,1,VALID_INPUT,
+4002621391,1,VALID_INPUT,
+4002749175,1,VALID_INPUT,
+4002791372,1,VALID_INPUT,
+4002791373,1,VALID_INPUT,
+4002827501,1,DATA_QUALITY,Invalid installation prefix
+4002830405,1,VALID_INPUT,
+4002830407,1,VALID_INPUT,
+4002840002,1,VALID_INPUT,
+4002851416,1,DATA_QUALITY,Missing/invalid Nombre (required workers); Missing/zero/invalid normal duration
+4002853395,1,VALID_INPUT,
+4002882407,1,VALID_INPUT,
+4002909613,1,DATA_QUALITY,Invalid installation prefix
+4002909694,1,DATA_QUALITY,Invalid installation prefix
+4002909700,1,VALID_INPUT,
+4002909825,1,DATA_QUALITY,Invalid installation prefix
+4002909867,1,DATA_QUALITY,Invalid installation prefix
+4002909868,1,DATA_QUALITY,Invalid installation prefix
+4002909967,1,DATA_QUALITY,Missing/invalid Nombre (required workers); Missing/zero/invalid normal duration
+4002560273,1,VALID_INPUT,
+4002941637,1,DATA_QUALITY,Invalid installation prefix
+4002945983,1,VALID_INPUT,
+4002947393,1,VALID_INPUT,
+4002701388,9,VALID_INPUT,
+4002701426,9,VALID_INPUT,
+4002701452,10,VALID_INPUT,
+4002701489,1,VALID_INPUT,
+4002701491,1,VALID_INPUT,
+4002701492,1,VALID_INPUT,
+4002701494,1,VALID_INPUT,
+4002701496,1,VALID_INPUT,
+4002701505,9,VALID_INPUT,
+4002701529,1,VALID_INPUT,
+4002701530,1,VALID_INPUT,
+4002701533,1,VALID_INPUT,
+4002701546,9,VALID_INPUT,
+4002701573,1,VALID_INPUT,
+4002701574,1,VALID_INPUT,
+4002701577,1,VALID_INPUT,
+4002701579,1,VALID_INPUT,
+4002701581,1,VALID_INPUT,
+4002701582,1,VALID_INPUT,
+4002701583,1,VALID_INPUT,
+4002701585,1,VALID_INPUT,
+4002701631,1,VALID_INPUT,
+4002701633,1,VALID_INPUT,
+4002701635,1,VALID_INPUT,
+4002701637,1,VALID_INPUT,
+4002701638,1,VALID_INPUT,
+4002701640,1,VALID_INPUT,
+4002701642,1,VALID_INPUT,
+4002701644,1,VALID_INPUT,
+4002701647,1,VALID_INPUT,
+4002701648,1,VALID_INPUT,
+4002701650,1,VALID_INPUT,
+4002701651,1,VALID_INPUT,
+4002701654,1,VALID_INPUT,
+4002701655,1,VALID_INPUT,
+4002701657,1,VALID_INPUT,
+4002701659,1,VALID_INPUT,
+4002701660,1,VALID_INPUT,
+4002701662,1,VALID_INPUT,
+4002701696,1,VALID_INPUT,
+4002701699,1,VALID_INPUT,
+4002701700,1,VALID_INPUT,
+4002701701,1,VALID_INPUT,
+4002701702,1,VALID_INPUT,
+4002701704,1,VALID_INPUT,
+4002701705,1,VALID_INPUT,
+4002701708,1,VALID_INPUT,
+4002701710,1,VALID_INPUT,
+4002701747,1,VALID_INPUT,
+4002701748,1,VALID_INPUT,
+4002701750,1,VALID_INPUT,
+4002701752,1,VALID_INPUT,
+4002701755,1,VALID_INPUT,
+4002701758,1,VALID_INPUT,
+4002701761,1,VALID_INPUT,
+4002701763,1,VALID_INPUT,
+4002701766,1,VALID_INPUT,
+4002701780,2,VALID_INPUT,
+4002701781,2,VALID_INPUT,
+4002701784,2,VALID_INPUT,
+4002701786,2,VALID_INPUT,
+4002701789,2,VALID_INPUT,
+4002701791,2,VALID_INPUT,
+4002701793,2,VALID_INPUT,
+4002701797,1,VALID_INPUT,
+4002701798,1,VALID_INPUT,
+4002701799,1,VALID_INPUT,
+4002701800,1,VALID_INPUT,
+4002701802,1,VALID_INPUT,
+4002701803,1,VALID_INPUT,
+4002701804,1,VALID_INPUT,
+4002701805,1,VALID_INPUT,
+4002701806,1,VALID_INPUT,
+4002701812,2,VALID_INPUT,
+4002701814,2,VALID_INPUT,
+4002701817,2,VALID_INPUT,
+4002701819,2,VALID_INPUT,
+4002701826,2,VALID_INPUT,
+4002701829,2,VALID_INPUT,
+4002701831,2,VALID_INPUT,
+4002701833,2,VALID_INPUT,
+4002701836,2,VALID_INPUT,
+4002701837,1,VALID_INPUT,
+4002701838,1,VALID_INPUT,
+4002701839,1,VALID_INPUT,
+4002701840,1,VALID_INPUT,
+4002701841,1,VALID_INPUT,
+4002701842,1,VALID_INPUT,
+4002701843,1,VALID_INPUT,
+4002701845,1,VALID_INPUT,
+4002701846,1,VALID_INPUT,
+4002701851,2,VALID_INPUT,
+4002701852,2,VALID_INPUT,
+4002701854,2,VALID_INPUT,
+4002701855,2,VALID_INPUT,
+4002701856,2,VALID_INPUT,
+4002701858,1,VALID_INPUT,
+4002701859,1,VALID_INPUT,
+4002701860,1,VALID_INPUT,
+4002701861,1,VALID_INPUT,
+4002701862,1,VALID_INPUT,
+4002701863,1,VALID_INPUT,
+4002701864,1,VALID_INPUT,
+4002701865,1,VALID_INPUT,
+4002701866,1,VALID_INPUT,
+4002701868,1,VALID_INPUT,
+4002701869,1,VALID_INPUT,
+4002701870,1,VALID_INPUT,
+4002701871,1,VALID_INPUT,
+4002701872,1,VALID_INPUT,
+4002701873,1,VALID_INPUT,
+4002701874,1,VALID_INPUT,
+4002701875,1,VALID_INPUT,
+4002701876,1,VALID_INPUT,
+4002701878,1,VALID_INPUT,
+4002701879,1,VALID_INPUT,
+4002701880,1,VALID_INPUT,
+4002701881,1,VALID_INPUT,
+4002701882,1,VALID_INPUT,
+4002701883,1,VALID_INPUT,
+4002701884,1,VALID_INPUT,
+4002701885,1,VALID_INPUT,
+4002701886,1,VALID_INPUT,
+4002701888,1,VALID_INPUT,
+4002701889,1,VALID_INPUT,
+4002701890,1,VALID_INPUT,
+4002701891,1,VALID_INPUT,
+4002701892,1,VALID_INPUT,
+4002701893,1,VALID_INPUT,
+4002701894,1,VALID_INPUT,
+4002701895,1,VALID_INPUT,
+4002701896,1,VALID_INPUT,
+4002763531,1,VALID_INPUT,
+4002763839,2,VALID_INPUT,
+4002763841,2,VALID_INPUT,
+4002763842,2,VALID_INPUT,
+4002763843,2,VALID_INPUT,
+4002763846,2,VALID_INPUT,
+4002763848,2,VALID_INPUT,
+4002840518,2,VALID_INPUT,
+4002840520,2,VALID_INPUT,
+4002840522,2,VALID_INPUT,
+4002840525,2,VALID_INPUT,
+4002840538,2,VALID_INPUT,
+4002840539,2,VALID_INPUT,
+4002840541,2,VALID_INPUT,
+4002840543,2,VALID_INPUT,
+4002840544,2,VALID_INPUT,
+4002617658,9,VALID_INPUT,
+4003035462,1,VALID_INPUT,
+4003035463,1,VALID_INPUT,
+4003035464,1,VALID_INPUT,
+4003035546,1,VALID_INPUT,
+4002144244,1,DATA_QUALITY,Required team exceeds nominal center headcount
+4002144247,1,DATA_QUALITY,Required team exceeds nominal center headcount
+4002418899,1,DATA_QUALITY,Required team exceeds nominal center headcount
+4003035793,1,VALID_INPUT,
+4003035795,1,VALID_INPUT,
+4003035796,1,VALID_INPUT,
+4003036270,1,VALID_INPUT,
+4003038505,1,VALID_INPUT,
+4003042115,1,VALID_INPUT,
+4003042118,1,VALID_INPUT,
+4003042196,1,VALID_INPUT,
+4003042197,1,VALID_INPUT,
+4003042198,1,VALID_INPUT,
+4003042199,1,VALID_INPUT,
+4003042225,1,VALID_INPUT,
+4002559222,1,DATA_QUALITY,Required team exceeds nominal center headcount
+4003060898,1,DATA_QUALITY,Required team exceeds nominal center headcount
+4003060899,1,DATA_QUALITY,Required team exceeds nominal center headcount
+4003060923,1,DATA_QUALITY,Required team exceeds nominal center headcount
+4003060966,1,DATA_QUALITY,Required team exceeds nominal center headcount
+4003060968,1,VALID_INPUT,
+4003060969,1,VALID_INPUT,
+4003061341,1,VALID_INPUT,
+4003061342,1,VALID_INPUT,
+4003063275,1,VALID_INPUT,
+4003063451,1,VALID_INPUT,
+4003063455,1,VALID_INPUT,
+4003063456,2,VALID_INPUT,
+4003063532,1,VALID_INPUT,
+4003063542,1,VALID_INPUT,
+4003063552,2,VALID_INPUT,
+4003063553,1,VALID_INPUT,
+4003063554,1,VALID_INPUT,
+4003063555,1,VALID_INPUT,
+4003063613,1,VALID_INPUT,
+4003063621,1,VALID_INPUT,
+4003063628,1,VALID_INPUT,
+4003063641,1,VALID_INPUT,
+4003063642,1,VALID_INPUT,
+4003063649,1,VALID_INPUT,
+4003063660,1,VALID_INPUT,
+4003063670,1,VALID_INPUT,
+4002240993,1,DATA_QUALITY,Required team exceeds nominal center headcount
+4002559226,1,DATA_QUALITY,Required team exceeds nominal center headcount
+4003104090,1,VALID_INPUT,
+4003104091,1,VALID_INPUT,
+4003104093,1,VALID_INPUT,
+4003104095,1,VALID_INPUT,
+4003104195,1,VALID_INPUT,
+4003104196,1,VALID_INPUT,
+4003104197,1,VALID_INPUT,
+4003104199,1,VALID_INPUT,
+4003104336,1,VALID_INPUT,
+4003104337,1,VALID_INPUT,
+4003104338,1,VALID_INPUT,
+4003104339,1,VALID_INPUT,
+4003104341,1,VALID_INPUT,
+4003104342,1,VALID_INPUT,
+4003104344,1,VALID_INPUT,
+4003104347,1,VALID_INPUT,
+4003104360,1,VALID_INPUT,
+4003104362,1,DATA_QUALITY,Invalid installation prefix
+4003104364,1,VALID_INPUT,
+4003104625,1,VALID_INPUT,
+4003104626,1,VALID_INPUT,
+4003104647,1,DATA_QUALITY,Invalid installation prefix
+4002763455,9,VALID_INPUT,
+4002840349,9,VALID_INPUT,
+4002884121,9,VALID_INPUT,
+4002884134,9,VALID_INPUT,
+4002884155,9,VALID_INPUT,
+4002933922,9,VALID_INPUT,
+4002933964,10,VALID_INPUT,
+4002933973,9,VALID_INPUT,
+4002933978,9,VALID_INPUT,
+4002934028,9,VALID_INPUT,
+4002934031,9,VALID_INPUT,
+4003114800,1,VALID_INPUT,
+4003129326,1,VALID_INPUT,
+4003129328,1,VALID_INPUT,
+4002560265,1,VALID_INPUT,
+4002763427,1,VALID_INPUT,
+4002763606,1,VALID_INPUT,
+4002763616,1,VALID_INPUT,
+4003161923,1,DATA_QUALITY,Invalid installation prefix
+4003161940,1,DATA_QUALITY,Invalid installation prefix
+4003164434,1,VALID_INPUT,
+4003164435,1,VALID_INPUT,
+4003178855,1,VALID_INPUT,
+4003178856,1,VALID_INPUT,
+4003178902,1,VALID_INPUT,
+4002497818,1,DATA_QUALITY,Required team exceeds nominal center headcount
+4002497825,1,DATA_QUALITY,Required team exceeds nominal center headcount
+4002559291,1,DATA_QUALITY,Required team exceeds nominal center headcount
+4002840488,1,DATA_QUALITY,Required team exceeds nominal center headcount
+4002840503,1,DATA_QUALITY,Required team exceeds nominal center headcount
+4003063647,1,VALID_INPUT,
+4003208085,1,DATA_QUALITY,Invalid installation prefix
+4003211405,1,DATA_QUALITY,Invalid installation prefix
+4003211413,1,VALID_INPUT,
+4003212355,1,VALID_INPUT,
+4003213117,1,VALID_INPUT,
+4003213118,1,VALID_INPUT,
+4003213119,1,DATA_QUALITY,Required team exceeds nominal center headcount
+4003197369,1,DATA_QUALITY,Invalid installation prefix
+4002840487,1,DATA_QUALITY,Required team exceeds nominal center headcount
+4003063700,1,VALID_INPUT,
+4003236183,1,VALID_INPUT,
+4003236184,1,VALID_INPUT,
+4003241031,1,VALID_INPUT,
+4003241036,1,VALID_INPUT,
+4003241165,1,VALID_INPUT,
+4003241169,1,VALID_INPUT,
+4003241176,1,VALID_INPUT,
+4003241177,1,VALID_INPUT,
+4003256252,1,VALID_INPUT,
+4003259583,1,VALID_INPUT,
+4003259589,1,VALID_INPUT,
+4003259626,1,VALID_INPUT,
+4003259631,1,VALID_INPUT,
+4003259636,1,VALID_INPUT,
+4003259637,1,VALID_INPUT,
+4003274217,1,VALID_INPUT,
+4003274218,1,VALID_INPUT,
+4003274918,1,VALID_INPUT,
+4003276598,1,VALID_INPUT,
+4003276749,1,DATA_QUALITY,Invalid installation prefix
+4003276946,1,DATA_QUALITY,Invalid installation prefix
+4003277141,1,DATA_QUALITY,Invalid installation prefix
+4003280041,1,VALID_INPUT,
+4003063651,1,VALID_INPUT,
+4003292055,1,VALID_INPUT,
+4003292057,1,VALID_INPUT,
+4003292058,1,VALID_INPUT,
+4003292059,1,VALID_INPUT,
+4003292120,1,VALID_INPUT,
+4003292278,1,VALID_INPUT,
+4003292340,1,VALID_INPUT,
+4003292342,1,VALID_INPUT,
+4003292345,1,VALID_INPUT,
+4003292347,1,VALID_INPUT,
+4003292348,1,VALID_INPUT,
+4003292351,1,VALID_INPUT,
+4003292354,1,VALID_INPUT,
+4003292357,1,VALID_INPUT,
+4003292422,1,VALID_INPUT,
+4003292427,1,VALID_INPUT,
+4003292429,1,VALID_INPUT,
+4003292438,1,VALID_INPUT,
+4003304967,1,VALID_INPUT,
+4003308610,1,DATA_QUALITY,Invalid installation prefix
+4003308612,1,VALID_INPUT,
+4003308685,1,VALID_INPUT,
+4003308686,1,VALID_INPUT,
+4003308688,1,VALID_INPUT,
+4003358774,1,VALID_INPUT,
+4002840209,9,VALID_INPUT,
+4002979966,4,VALID_INPUT,
+4003009494,9,VALID_INPUT,
+4003361778,1,VALID_INPUT,
+4003361779,1,VALID_INPUT,
+4003361817,1,VALID_INPUT,
+4003361818,1,VALID_INPUT,
+4003361879,1,VALID_INPUT,
+4003361908,1,VALID_INPUT,
+4003361948,1,VALID_INPUT,
+4002763635,6,VALID_INPUT,
+4002763645,6,VALID_INPUT,
+4002763653,6,VALID_INPUT,
+4002763661,6,VALID_INPUT,
+4002763668,6,VALID_INPUT,
+4003009318,4,VALID_INPUT,
+4003009486,6,VALID_INPUT,
+4003009495,5,VALID_INPUT,
+4003009525,5,VALID_INPUT,
+4003009536,5,VALID_INPUT,
+4003009543,5,VALID_INPUT,
+4003009550,5,VALID_INPUT,
+4003009559,4,VALID_INPUT,
+4003361886,1,VALID_INPUT,
+4003009664,23,DATA_QUALITY,Invalid installation prefix; Missing/zero/invalid normal duration; Unsupported duration unit
+4003391704,1,VALID_INPUT,
+4003391706,1,VALID_INPUT,
+4003391710,1,VALID_INPUT,
+4003391752,1,VALID_INPUT,
+4003392330,1,VALID_INPUT,
+4003392403,1,VALID_INPUT,
+4003412431,1,VALID_INPUT,
+4003412432,1,VALID_INPUT,
+4002617652,14,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002617777,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002617783,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002617790,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002617798,7,VALID_INPUT,
+4002617806,7,VALID_INPUT,
+4002617816,14,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002617823,7,VALID_INPUT,
+4002617832,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002617858,6,VALID_INPUT,
+4002617863,6,VALID_INPUT,
+4002617889,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002617892,6,VALID_INPUT,
+4002617893,6,VALID_INPUT,
+4002617912,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002617916,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002617953,6,VALID_INPUT,
+4002617958,6,VALID_INPUT,
+4002617968,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002617974,14,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002617978,6,VALID_INPUT,
+4002617979,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002617981,6,VALID_INPUT,
+4002617984,6,VALID_INPUT,
+4002617987,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002617988,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002617991,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002700865,6,VALID_INPUT,
+4002700930,6,VALID_INPUT,
+4002700993,6,VALID_INPUT,
+4002701023,6,VALID_INPUT,
+4002701038,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002701055,7,DATA_QUALITY,Missing/invalid Nombre (required workers); Missing/zero/invalid normal duration; Unsupported duration unit
+4002701139,14,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002701149,6,VALID_INPUT,
+4002701152,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002701157,6,VALID_INPUT,
+4002701159,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002701170,6,VALID_INPUT,
+4002701173,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002701176,6,VALID_INPUT,
+4002701185,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002701191,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002701193,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002701200,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002701209,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002701217,14,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002701225,14,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002701232,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002701240,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002701246,6,VALID_INPUT,
+4002701257,6,VALID_INPUT,
+4002701260,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002701266,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002701269,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002701273,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002701276,14,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002701278,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002839994,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002840089,6,VALID_INPUT,
+4002884015,9,VALID_INPUT,
+4002884018,23,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002884019,5,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002884041,23,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002884043,8,VALID_INPUT,
+4002884293,14,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002884294,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002884296,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002884298,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002933854,4,VALID_INPUT,
+4002933905,4,VALID_INPUT,
+4002933936,6,VALID_INPUT,
+4002933962,5,VALID_INPUT,
+4002933972,5,VALID_INPUT,
+4002933975,5,VALID_INPUT,
+4002933979,5,VALID_INPUT,
+4002933994,14,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4002934022,5,VALID_INPUT,
+4002934025,4,VALID_INPUT,
+4002979962,6,VALID_INPUT,
+4002979968,1,VALID_INPUT,
+4002979969,1,VALID_INPUT,
+4002979970,1,VALID_INPUT,
+4002979971,1,VALID_INPUT,
+4002979972,1,VALID_INPUT,
+4002979973,1,VALID_INPUT,
+4002979974,1,VALID_INPUT,
+4002979975,1,VALID_INPUT,
+4002979986,6,VALID_INPUT,
+4002979992,6,VALID_INPUT,
+4003009614,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003009618,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003009623,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003060984,7,VALID_INPUT,
+4003060985,5,VALID_INPUT,
+4003060986,7,VALID_INPUT,
+4003060990,7,VALID_INPUT,
+4003060996,7,VALID_INPUT,
+4003061000,7,VALID_INPUT,
+4003061001,7,VALID_INPUT,
+4003061003,7,VALID_INPUT,
+4003061005,7,VALID_INPUT,
+4003061007,9,VALID_INPUT,
+4003061010,7,VALID_INPUT,
+4003061012,9,VALID_INPUT,
+4003061015,7,VALID_INPUT,
+4003061024,9,VALID_INPUT,
+4003061030,5,VALID_INPUT,
+4003061031,9,VALID_INPUT,
+4003061036,4,VALID_INPUT,
+4003061037,10,VALID_INPUT,
+4003061039,5,VALID_INPUT,
+4003061043,4,VALID_INPUT,
+4003061045,10,VALID_INPUT,
+4003061053,9,VALID_INPUT,
+4003061061,9,VALID_INPUT,
+4003061069,9,VALID_INPUT,
+4003061076,9,VALID_INPUT,
+4003061101,9,VALID_INPUT,
+4003061102,5,VALID_INPUT,
+4003061106,9,VALID_INPUT,
+4003061120,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061123,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061127,14,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061131,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061133,7,VALID_INPUT,
+4003061134,7,VALID_INPUT,
+4003061136,7,VALID_INPUT,
+4003061139,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061142,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061143,7,VALID_INPUT,
+4003061148,14,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061149,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061151,7,VALID_INPUT,
+4003061154,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061156,7,VALID_INPUT,
+4003061158,14,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061161,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061162,7,VALID_INPUT,
+4003061164,7,VALID_INPUT,
+4003061166,14,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061167,14,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061168,14,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061169,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061171,14,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061172,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061174,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061175,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061176,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061177,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061178,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061179,7,VALID_INPUT,
+4003061181,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061183,14,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061184,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061185,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061186,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061187,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061188,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061190,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061192,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061193,14,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061194,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061195,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061196,7,VALID_INPUT,
+4003061197,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061198,14,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061199,14,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061201,7,VALID_INPUT,
+4003061202,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061203,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061204,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061205,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061206,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061207,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061210,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061212,7,VALID_INPUT,
+4003061213,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061214,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061215,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061216,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061217,7,VALID_INPUT,
+4003061218,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061220,14,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061221,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061222,7,VALID_INPUT,
+4003061223,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061224,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061225,7,VALID_INPUT,
+4003061226,7,VALID_INPUT,
+4003061228,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061229,7,VALID_INPUT,
+4003061230,14,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061231,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061232,7,VALID_INPUT,
+4003061233,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061236,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061237,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061238,7,VALID_INPUT,
+4003061240,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061242,14,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061243,7,VALID_INPUT,
+4003061249,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061250,14,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061253,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061254,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061255,7,VALID_INPUT,
+4003061256,7,VALID_INPUT,
+4003061257,23,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061259,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061260,7,VALID_INPUT,
+4003061262,7,VALID_INPUT,
+4003061265,7,VALID_INPUT,
+4003061268,7,VALID_INPUT,
+4003061269,5,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061270,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061272,14,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061274,7,VALID_INPUT,
+4003061275,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061277,7,VALID_INPUT,
+4003061278,23,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061286,14,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061296,14,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061298,7,VALID_INPUT,
+4003061299,14,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061304,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061306,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061308,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061311,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061313,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061317,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061327,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061329,7,VALID_INPUT,
+4003061330,7,VALID_INPUT,
+4003061331,14,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061332,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061333,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061334,14,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061335,9,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4003061336,7,DATA_QUALITY,Missing/zero/invalid normal duration; Unsupported duration unit
+4001891048,1,VALID_INPUT,
+4003198413,1,VALID_INPUT,
+4003198431,1,VALID_INPUT,
+4003198432,1,VALID_INPUT,
+4003198448,1,VALID_INPUT,
+4003317686,1,DATA_QUALITY,Invalid installation prefix
+4003343398,1,VALID_INPUT,
+4002659009,0,NOT_ELIGIBLE,No operation records or priority outside P2–P4
+4002851643,1,NOT_ELIGIBLE,No operation records or priority outside P2–P4
+4003035507,1,NOT_ELIGIBLE,No operation records or priority outside P2–P4
+4003035543,1,NOT_ELIGIBLE,No operation records or priority outside P2–P4
+4003035789,0,NO_REMAINING,No remaining operations under CONF status rule

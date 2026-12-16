@@ -1,0 +1,8 @@
+PASS 12-operation OT compressed into one exact contiguous chain
+PASS Off-grid successor preserved under coarse independent start grid
+PASS Same OT, different centers, shared installation prefix
+PASS C8 unequal calendars: idle routine gap rejected
+PASS Full-grid exhaustive reference objective agrees, scenario 1
+PASS Full-grid exhaustive reference objective agrees, scenario 2
+PASS Full-grid exhaustive reference objective agrees, scenario 3
+7/7 passed

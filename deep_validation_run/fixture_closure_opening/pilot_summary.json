@@ -1,0 +1,152 @@
+{
+  "headcounts": {
+    "ME": 6,
+    "EL": 4
+  },
+  "slot_minutes": 60,
+  "start_stride_minutes": 60,
+  "calendar_days": 21,
+  "planning_days": 21,
+  "planning_start": "2026-12-21",
+  "backend": "cp-sat",
+  "synthetic_availability": false,
+  "initial_planning_only": false,
+  "schedule_generated": true,
+  "approval_status": "DRAFT_REQUIRES_ENGINEER_VALIDATION",
+  "as_of": "2026-12-22 12:00",
+  "history_assumed": false,
+  "selected_ots": 6,
+  "operations": 6,
+  "hard_violations": 0,
+  "max_daily_rate": 0.5,
+  "changes": {
+    "MOVED": 1,
+    "ADDED": 1
+  },
+  "affected": [
+    "affected"
+  ],
+  "newly_available_candidates": [
+    "opened"
+  ],
+  "started": [
+    "done",
+    "mandatory",
+    "ongoing"
+  ],
+  "protected": [
+    "done",
+    "fixed",
+    "mandatory",
+    "ongoing"
+  ],
+  "fixed": [
+    "done",
+    "fixed",
+    "mandatory",
+    "ongoing"
+  ],
+  "movable": [
+    "affected",
+    "opened"
+  ],
+  "baseline_objective": -1.4082280641857283,
+  "baseline_selected_ots": 6,
+  "baseline_operations": 6,
+  "baseline_slots": 29,
+  "baseline_worker_slots": 78,
+  "best_objective": -1.4855923523386816,
+  "objective_improvement": 0.07736428815295326,
+  "objective_components": {
+    "useful": -0.9666666666666667,
+    "under": 2.066666666666667,
+    "orange": 0.0,
+    "priority": -2.575247524752475,
+    "occupation": 0.2,
+    "span": 0.1,
+    "stability": -0.3103448275862069
+  },
+  "global_optimality_proven": false,
+  "trace": [
+    {
+      "iteration": 1,
+      "strategy": "priority",
+      "free_ots": 2,
+      "fixed_ots": 4,
+      "solver_status": "OPTIMAL",
+      "variables": 229,
+      "constraints": 724,
+      "hint_variables": 229,
+      "before_objective": -1.4082280641857283,
+      "candidate_objective": -1.4855923523386816,
+      "accepted": true,
+      "best_objective": -1.4855923523386816,
+      "selected_ots": 6,
+      "elapsed_seconds": 0.842
+    },
+    {
+      "iteration": 2,
+      "strategy": "center",
+      "free_ots": 2,
+      "fixed_ots": 4,
+      "solver_status": "OPTIMAL",
+      "variables": 229,
+      "constraints": 724,
+      "hint_variables": 229,
+      "before_objective": -1.4855923523386816,
+      "candidate_objective": -1.4855923523386816,
+      "accepted": false,
+      "best_objective": -1.4855923523386816,
+      "selected_ots": 6,
+      "elapsed_seconds": 0.151
+    },
+    {
+      "iteration": 3,
+      "strategy": "installation",
+      "free_ots": 2,
+      "fixed_ots": 4,
+      "solver_status": "OPTIMAL",
+      "variables": 229,
+      "constraints": 724,
+      "hint_variables": 229,
+      "before_objective": -1.4855923523386816,
+      "candidate_objective": -1.4855923523386816,
+      "accepted": false,
+      "best_objective": -1.4855923523386816,
+      "selected_ots": 6,
+      "elapsed_seconds": 0.138
+    },
+    {
+      "iteration": 4,
+      "strategy": "time_window",
+      "free_ots": 2,
+      "fixed_ots": 4,
+      "solver_status": "OPTIMAL",
+      "variables": 229,
+      "constraints": 724,
+      "hint_variables": 229,
+      "before_objective": -1.4855923523386816,
+      "candidate_objective": -1.4855923523386816,
+      "accepted": false,
+      "best_objective": -1.4855923523386816,
+      "selected_ots": 6,
+      "elapsed_seconds": 0.143
+    },
+    {
+      "iteration": 5,
+      "strategy": "underloaded",
+      "free_ots": 2,
+      "fixed_ots": 4,
+      "solver_status": "OPTIMAL",
+      "variables": 229,
+      "constraints": 724,
+      "hint_variables": 229,
+      "before_objective": -1.4855923523386816,
+      "candidate_objective": -1.4855923523386816,
+      "accepted": false,
+      "best_objective": -1.4855923523386816,
+      "selected_ots": 6,
+      "elapsed_seconds": 0.142
+    }
+  ]
+}

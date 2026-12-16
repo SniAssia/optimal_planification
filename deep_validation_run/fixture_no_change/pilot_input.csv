@@ -1,0 +1,7 @@
+ot,operation,work_center,full_location,installation_prefix,modeled_hours,required_workers,priority,atpl_reference,global_priority
+done,0010,EL,KS02-SA-FSEC-C,KS02-SA-FSEC-C,2,2,P2,2026-12-20,1
+ongoing,0010,EL,KS02-SA-FSEC-X,KS02-SA-FSEC-X,4,2,P2,2026-12-20,1
+affected,0010,ME,KS02-SA-FSEC-A,KS02-SA-FSEC-A,4,3,P2,2026-12-20,1
+opened,0010,ME,KS02-SA-FSEC-B,KS02-SA-FSEC-B,4,3,P2,2026-12-20,1
+mandatory,0010,ME,KS02-SA-FSEC-M,KS02-SA-FSEC-M,12,3,P2,2026-12-20,1
+fixed,0010,EL,KS02-SA-FSEC-X,KS02-SA-FSEC-X,3,2,P2,2026-12-20,1

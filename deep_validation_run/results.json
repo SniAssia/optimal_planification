@@ -1,0 +1,110 @@
+[
+  {
+    "test": "run_tests",
+    "status": "PASS",
+    "seconds": 7.44,
+    "detail": ""
+  },
+  {
+    "test": "run_scalability_tests",
+    "status": "PASS",
+    "seconds": 1.96,
+    "detail": ""
+  },
+  {
+    "test": "run_office_tests",
+    "status": "PASS",
+    "seconds": 2.0,
+    "detail": ""
+  },
+  {
+    "test": "run_flexible_tests",
+    "status": "PASS",
+    "seconds": 2.67,
+    "detail": ""
+  },
+  {
+    "test": "run_hybrid_tests",
+    "status": "PASS",
+    "seconds": 2.98,
+    "detail": ""
+  },
+  {
+    "test": "run_workforce_tests",
+    "status": "PASS",
+    "seconds": 3.19,
+    "detail": ""
+  },
+  {
+    "test": "run_replan_tests",
+    "status": "PASS",
+    "seconds": 3.05,
+    "detail": ""
+  },
+  {
+    "test": "fixture_closure_and_opening",
+    "status": "PASS",
+    "seconds": 3.89,
+    "detail": ""
+  },
+  {
+    "test": "fixture_no_change",
+    "status": "PASS",
+    "seconds": 1.81,
+    "detail": ""
+  },
+  {
+    "test": "fixture_mandatory_interruption",
+    "status": "PASS",
+    "seconds": 2.64,
+    "detail": ""
+  },
+  {
+    "test": "fixture_actual_deviation",
+    "status": "PASS",
+    "seconds": 2.77,
+    "detail": ""
+  },
+  {
+    "test": "fixture_missing_approval",
+    "status": "PASS",
+    "seconds": 2.42,
+    "detail": ""
+  },
+  {
+    "test": "fixture_past_update",
+    "status": "PASS",
+    "seconds": 1.47,
+    "detail": ""
+  },
+  {
+    "test": "fixture_second_event_snapshot",
+    "status": "PASS",
+    "seconds": 1.69,
+    "detail": ""
+  },
+  {
+    "test": "full_SAP_initial_generation",
+    "status": "PASS",
+    "seconds": 655.9,
+    "detail": ""
+  },
+  {
+    "test": "full_SAP_export_audit",
+    "status": "PASS",
+    "seconds": 9.27,
+    "detail": ""
+  },
+  {
+    "test": "full_SAP_closure_repair",
+    "status": "PASS",
+    "seconds": 60.04,
+    "detail": ""
+  },
+  {
+    "test": "full_SAP_mandatory_recovery",
+    "status": "PASS",
+    "seconds": 11.14,
+    "detail": ""
+  }
+]

@@ -1,0 +1,15 @@
+Initial feasible plan: 429 OTs, 1174 operations, objective=-7.68690860
+LNS 01 priority: free=1 OPTIMAL, accepted=False, best=-7.68690860, OTs=429, 6.94s
+LNS 02 center: free=1 OPTIMAL, accepted=False, best=-7.68690860, OTs=429, 3.953s
+LNS 03 installation: free=1 OPTIMAL, accepted=False, best=-7.68690860, OTs=429, 3.176s
+LNS 04 time_window: free=1 OPTIMAL, accepted=False, best=-7.68690860, OTs=429, 4.921s
+LNS 05 underloaded: free=1 OPTIMAL, accepted=False, best=-7.68690860, OTs=429, 7.759s
+{
+  "selected_ots": 429,
+  "changes": {
+    "MOVED": 1
+  },
+  "hard_violations": 0,
+  "max_daily_rate": 0.8,
+  "approval_status": "DRAFT_REQUIRES_ENGINEER_VALIDATION"
+}

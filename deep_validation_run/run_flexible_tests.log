@@ -1,0 +1,22 @@
+PASS All ten office hours eligible; quota remains eight hours
+PASS 10:00–18:00 eight-hour operation valid
+PASS Reserve in middle of day across separate OTs valid
+PASS Two separate one-hour reserve gaps valid
+PASS 20h starts at 10:00 then resumes 08:00, 8+8+4
+PASS Earlier work consumes quota: continuation after 5h
+PASS Remove quota-filling predecessor: same pause is invalid
+PASS Voluntary same-day gap rejected
+PASS Outside office hours rejected
+PASS 8.1h hard cap rejected
+PASS Weekend continuation resumes Monday 08:00
+PASS Authorization only 10:00–18:00 accepted
+PASS Unexpected installation closure cannot be skipped
+PASS Break + fixed commitment: 9h physical, 7.2h cap, 6.2h residual
+PASS Contiguous operations same OT/center can finish at 18:00
+PASS Multi-center parallel execution at 17:00
+PASS Local solver preserves fixed continuation and its quota support
+Initial feasible plan: 1 OTs, 1 operations, objective=-2.21876264
+LNS 01 priority: free=1 OPTIMAL, accepted=False, best=-2.21876264, OTs=1, 0.01s
+PASS Hybrid schedules late-only authorization, keeps feasible incumbent
+PASS CP-SAT/MILP pattern selection schedules both with middle reserve
+19/19 passed

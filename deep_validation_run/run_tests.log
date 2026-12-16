@@ -1,0 +1,25 @@
+PASS C2/C7: 20h = 8+8+4, no 100% day
+PASS C2/C7: 30h at 8h/day uses 384+384+384+384+264 minutes
+PASS C1: impossible child postpones complete OT
+PASS C3: same-center sequential and contiguous across cutoff
+PASS C4/C10: compatible parallel work on same prefix
+PASS C5: no resource overlap
+PASS C6: closure cannot be skipped within operation
+PASS C6: exact four-part prefix, not string startswith
+PASS C6: short prefix rejected
+PASS C7: fixed commitments reduce routine hours
+PASS C7: 9h mandatory on 10h day infeasible
+PASS C7: fixed commitments alone exceed cap
+PASS C7: workload color boundaries
+PASS Objective: prefer green over avoidable orange
+PASS C8: gap between operations rejected
+PASS C9: completion in look-ahead
+PASS C9: frozen start and full continuation protected
+PASS C9: mandatory continuation conflict
+PASS C9: unrelated OT cannot start in extension
+PASS Reschedule after closure, preserve unaffected commitment
+PASS C4: technical precedence
+PASS C5: safety incompatibility
+PASS Priority: higher FIFO score breaks otherwise equal competition
+PASS Validator: deliberately invalid 90% schedule rejected
+24/24 passed
