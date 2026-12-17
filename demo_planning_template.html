@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KS02 | Planning demonstration</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6fa;color:#15283b;font:14px system-ui,sans-serif}main{max-width:1500px;margin:auto;padding:28px}header{background:#123047;color:white;padding:24px;border-radius:12px}h1{font-size:27px;margin:0 0 8px}h2{font-size:18px;margin:0 0 8px}p{line-height:1.5;margin:6px 0 14px}.muted{color:#5c7083;font-size:12px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px;margin:16px 0}.card,section{background:white;border:1px solid #dce5eb;border-radius:10px;padding:16px}.card strong{display:block;font-size:25px;color:#123047}.card span{color:#536b7d;font-size:12px}section{margin:16px 0}.filters{display:flex;gap:12px;flex-wrap:wrap;align-items:end}label{display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:650}select,input,button{font:inherit;border:1px solid #c8d5df;background:#fff;border-radius:6px;padding:8px;max-width:100%;color:#15283b}button{cursor:pointer;background:#123047;color:white}.scroll{overflow:auto;max-width:100%;border:1px solid #e0e8ee;border-radius:6px}.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;margin:10px 0}.swatch{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:5px;vertical-align:-1px}table{border-collapse:collapse;width:100%;font-size:12px;white-space:nowrap}th,td{padding:8px;text-align:left;border-bottom:1px solid #e4ebf0}th{background:#eaf0f5;color:#123047;position:sticky;top:0;z-index:1}tr:nth-child(even){background:#f8fafc}.heat td,.heat th{text-align:center;padding:7px;min-width:46px}.heat th:first-child,.heat td:first-child{text-align:left;position:sticky;left:0;background:#f0f4f7;z-index:2}.heat td.total{font-weight:700;background:#eaf0f5!important}.tooltip{display:none;position:fixed;pointer-events:none;z-index:5;background:#123047;color:white;padding:10px 12px;border-radius:6px;font-size:12px;white-space:pre-line;max-width:320px;box-shadow:0 4px 14px #0003}.sub{font-weight:650;color:#123047}.pill{display:inline-block;border-radius:4px;background:#e2eef6;padding:3px 7px}.note{border-left:3px solid #d39b3a;padding-left:10px;color:#526271}svg{display:block}#tablewrap{max-height:550px}@media(max-width:650px){main{padding:10px}header{padding:16px}.filters label{width:100%}}
+
+/* Demo view additions */
+header{background:linear-gradient(115deg,#123047,#205572)}.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:12px}.toolbar a,.actionlink{display:inline-block;text-decoration:none;background:#123047;color:white;padding:9px 13px;border-radius:7px;font-weight:600}.toolbar button.alt,.alt{background:white;color:#123047}.scopegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:12px 0}.scopegrid button{background:#f6f9fc;color:#123047;text-align:left;padding:12px;border:1px solid #d5e1eb}.scopegrid button.active{background:#123047;color:white;border-color:#123047}.scopegrid button small{display:block;margin-top:5px;opacity:.85}.event{border:1px solid #e9bd70;background:#fff8e9;border-left:5px solid #c48424}.event h2{color:#8a4c0d}.event .pill{background:#ffe8bd;color:#82470b}.success{background:#f0f8f5;border:1px solid #b7dfc9;border-left:5px solid #218557}.subnote{font-size:12px;color:#566a7c}.scopeheading{font-size:22px;font-weight:700;color:#123047;margin:8px 0}button:focus-visible,a:focus-visible{outline:3px solid #e5a83d;outline-offset:2px}#gantt{max-height:610px}#scopeCards .card{background:#f7fafc}.event[hidden]{display:none}.changed{background:#fff2cf!important}.event code{white-space:pre-wrap;overflow-wrap:anywhere}.scopegrid button b{font-size:14px}.state{font-weight:650;letter-spacing:.04em;font-size:11px;text-transform:uppercase;color:#d7ecf5;margin-bottom:7px}
+</style></head><body><main>
+<header><div id="state" class="state"></div><h1>KS02 · Maintenance planning V9</h1><div><span id="range"></span></div><div style="font-size:12px;margin-top:8px;color:#bdd3e5">08:00–18:00 office hours · <span id="policy">Flexible reserve</span> · maximum 80% daily load · <span id="source"></span></div></header>
+<div class="cards" id="cards"></div>
+<section id="navigation"><h2>Planning scope</h2><p class="muted">One site-wide optimization; individual work-center views are filters of the same plan, not separate solves.</p>
+<div class="toolbar"><button id="globalView">Global site planning</button><button id="notify" class="alt">Show installation change notification</button><span id="navLink"></span></div>
+<div class="scopegrid" id="scopeButtons"></div></section>
+<section id="eventPanel" class="event" hidden><div class="pill" id="eventStatus"></div><h2 id="eventTitle"></h2><p id="eventText"></p><div id="eventActions" class="toolbar"></div><div class="scroll" id="eventTableWrap" style="margin-top:12px"><table id="eventTable"></table></div></section>
+<section><h2>Selected planning summary</h2><div id="scopeTitle" class="scopeheading"></div><div id="scopeCards" class="cards"></div><p class="subnote">*Period utilization uses effective capacity and total load for the selected work center(s) and dates, including fixed commitments; ignores OT and installation filters.</p></section>
+<section><h2>01 / Interactive Gantt</h2><p class="muted">Overlapping operations are shown on separate visual lanes within each work center; these lanes are not named worker assignments. Each colored bar is an actual continuous execution segment. Bars with the same OT use the same color. Hover to see exact details; click a bar to filter by OT. Scroll horizontally for longer periods.</p>
+<div class="filters">
+<label>Period<select id="week"></select></label>
+<label>Work center<select id="center"></select></label><label>Installation prefix<select id="inst"></select></label><label>OT number<input id="ot" placeholder="e.g. 4002701784"></label><button id="reset">Reset filters</button></div>
+<div class="legend"><span><i class="swatch" style="background:#287b9c"></i>Execution (OT colors vary)</span><span><i class="swatch" style="background:#f2f4f7"></i>Weekend</span><span><i class="swatch" style="background:#fff1d6"></i>Look-ahead</span><span><i class="swatch" style="background:white;border:1px solid #ccd6e0"></i>No scheduled execution</span><span>Unused worker capacity contributes to the flexible reserve.</span></div>
+<div id="selection" class="muted"></div><div class="scroll" id="gantt"></div></section>
+<section><h2>02 / Daily workload by work center</h2><p class="muted">Full schedule, all filters ignored. Daily utilization is calculated in person-hours using the exported effective capacity, including fixed commitments. Hover for person-hours and capacity. Grey = under 30% or no capacity; green = 30–50%; orange = above 50–80%; red = above 80%.</p><div class="scroll"><table class="heat" id="heat"></table></div><div class="legend"><span>Utilization:</span><span id="scale"></span><span>Look-ahead columns have amber headers.</span></div></section>
+<section><h2>03 / Work-order summary</h2><p class="muted">One row per OT in the current Gantt selection. The dates, hours and operation counts below represent each selected OT's full schedule, including segments outside the selected dates.</p><div class="scroll" style="max-height:400px"><table id="orders"></table></div></section>
+<section><h2>04 / Execution details</h2><p class="muted">Every row is one segment from the source CSV. The table follows your Gantt filters.</p><div id="tablewrap" class="scroll"><table id="detail"></table></div></section>
+<p class="note">Source: pilot_schedule.csv and daily_load.csv. Demonstration only. Initial availability and execution history are simulated. A repaired plan remains a draft requiring engineer validation.</p>
+</main><div id="tip" class="tooltip"></div>
+<script>
+const data=__SCHEDULE_JSON__;
+const loads=__LOAD_JSON__;
+const config=__CONFIG_JSON__;
+const demo=__DEMO_JSON__;
+const $=id=>document.getElementById(id), unique=a=>[...new Set(a)].sort(), date0=Date.parse(config.origin+'T00:00:00Z'), day=86400000, dayCount=config.dayCount;
+
+const ts=s=>Date.parse(s.replace(' ','T')+':00Z'), dt=t=>new Date(t).toISOString().slice(0,10), fmt=t=>new Date(t).toLocaleDateString('en-GB',{day:'2-digit',month:'short',timeZone:'UTC'}), sum=a=>a.reduce((s,r)=>s+r.hours,0), ph=a=>a.reduce((s,r)=>s+r.person_hours,0), h=n=>n.toFixed(1);
+data.forEach(r=>{r.a=ts(r.start);r.b=ts(r.finish)});
+const centers=unique([...loads.map(r=>r.center),...data.map(r=>r.center)]), insts=unique(data.map(r=>r.installation_prefix)), otGroups=new Map();
+data.forEach(r=>{if(!otGroups.has(r.ot))otGroups.set(r.ot,[]);otGroups.get(r.ot).push(r)});
+const el=(tag,txt)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;return n};
+const addOptions=(id,vals,all)=>{let s=$(id);s.add(new Option(all,''));vals.forEach(v=>s.add(new Option(v,v)))};
+$('range').textContent=`${config.origin} – ${dt(date0+(dayCount-1)*day)}`;
+$('source').textContent=config.backend+' · '+(config.synthetic?'synthetic installation availability':'supplied installation availability');
+for(let i=0;i<Math.min(3,Math.ceil(dayCount/7));i++)$('week').add(new Option(`Week ${i+1} · ${fmt(date0+i*7*day)}–${fmt(date0+(i*7+6)*day)}`,String(i)));
+if(dayCount>21)$('week').add(new Option('Look-ahead','3'));
+$('week').add(new Option('Entire schedule','all'));
+addOptions('center',centers,'All work centers');addOptions('inst',insts,'All installations');
+[['Scheduled OTs',otGroups.size],['Operations',unique(data.map(r=>r.ot+'/'+r.operation)).length],['Execution hours',h(sum(data))+' h'],['Scheduled person-hours',h(ph(data))+' ph'],['Work centers',centers.length],['Installations',insts.length],['Segments',data.length]].forEach(([l,v])=>{let c=el('div');c.className='card';c.append(el('strong',v),el('span',l));$('cards').append(c)});
+const palette=['#176a9d','#15847f','#7055a3','#b96b22','#23784e','#a94370','#3765b4','#8d682c','#567287','#b14f45','#4a8ca1','#7863b6'];
+$('policy').textContent='Flexible aggregate workforce reserve';
+function color(ot){let hash=0;for(let c of ot)hash=(hash*31+c.charCodeAt(0))>>>0;return palette[hash%palette.length]}
+function sn(tag,attrs={},txt){let n=document.createElementNS('http://www.w3.org/2000/svg',tag);Object.entries(attrs).forEach(([k,v])=>n.setAttribute(k,v));if(txt!==undefined)n.textContent=txt;return n}
+function table(id,head,rows){let t=$(id);t.replaceChildren();let thead=el('thead'), tr=el('tr');head.forEach(v=>tr.append(el('th',v)));thead.append(tr);t.append(thead);let body=el('tbody');rows.forEach(row=>{let r=el('tr');row.forEach(v=>r.append(el('td',v)));body.append(r)});t.append(body)}
+function render(){
+ let w=$('week').value, a=w==='all'?0:w==='3'?21:Number(w)*7, b=w==='all'?dayCount:w==='3'?dayCount:Math.min(dayCount,a+7), t0=date0+a*day,t1=date0+b*day, days=b-a;
+ let rows=data.filter(r=>r.a<t1&&r.b>t0&&(!$('center').value||r.center===$('center').value)&&(!$('inst').value||r.installation_prefix===$('inst').value)&&(!$('ot').value.trim()||r.ot.includes($('ot').value.trim())));
+ let groupCenters=$('center').value?[$('center').value]:($('inst').value||$('ot').value.trim())?unique(rows.map(r=>r.center)):centers;
+ let lanes=[], laneOf=new Map();
+ for(const c of groupCenters){let ends=[];for(const r of rows.filter(r=>r.center===c).sort((a,b)=>a.a-b.a||a.b-b.b)){let i=ends.findIndex(x=>x<=r.a);if(i<0){i=ends.length;ends.push(r.b)}else ends[i]=r.b;laneOf.set(r,lanes.length+i)}for(let i=0;i<Math.max(1,ends.length);i++)lanes.push(i===0?c:'↳ parallel '+(i+1));}
+
+ $('selection').textContent=`${unique(rows.map(r=>r.ot)).length} OTs · ${rows.length} segments · ${h(sum(rows))} execution h · ${h(ph(rows))} person-hours in selection`;
+ const L=110,D=w==='all'?112:192,R=38,H=65, width=L+D*days+8,height=H+R*Math.max(lanes.length,1)+18;
+ let svg=sn('svg',{width,height,viewBox:`0 0 ${width} ${height}`,role:'img','aria-label':'Work center Gantt chart'});
+ svg.append(sn('rect',{width,height,fill:'#fff'}));
+ for(let i=0;i<days;i++){let t=t0+i*day,x=L+i*D,isWeekend=[0,6].includes(new Date(t).getUTCDay()),ext=t>=date0+21*day;
+ svg.append(sn('rect',{x,y:0,width:D,height:height-10,fill:ext?'#fff7e7':isWeekend?'#f0f3f6':'#fff'}));svg.append(sn('text',{x:x+8,y:20,fill:'#203b50','font-size':12,'font-weight':700},fmt(t)+' '+['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][new Date(t).getUTCDay()]));
+ if(!isWeekend){for(let [s,e,fill] of [[0,8,'#edf1f5'],[18,24,'#edf1f5']])svg.append(sn('rect',{x:x+s*D/24,y:53,width:(e-s)*D/24,height:height-63,fill,opacity:.75}));}
+ for(let k of [0,8,12,18]){let xx=x+k*D/24;svg.append(sn('line',{x1:xx,x2:xx,y1:30,y2:height-10,stroke:k===0?'#b0c1ce':'#dfe7ed','stroke-width':k===0?1.2:0.8}));svg.append(sn('text',{x:xx+3,y:47,fill:'#65798b','font-size':10},String(k).padStart(2,'0')+':00'))}}
+ lanes.forEach((c,i)=>{let y=H+i*R;svg.append(sn('text',{x:8,y:y+23,fill:'#233d50','font-size':12,'font-weight':600},c));svg.append(sn('line',{x1:0,x2:width,y1:y,y2:y,stroke:'#dce5ec'}))});
+ if(!lanes.length)svg.append(sn('text',{x:L+10,y:H+22,fill:'#64748b','font-size':13},'No segments match these filters.'));
+ rows.forEach(r=>{let i=laneOf.get(r),x=L+(r.a-t0)/day*D,ww=(r.b-r.a)/day*D,y=H+i*R+7;let bar=sn('rect',{x,y,width:ww,height:24,rx:1,fill:color(r.ot),tabindex:0,style:'cursor:pointer',stroke:demo.affected.includes(r.ot)?'#d99424':'none','stroke-width':demo.affected.includes(r.ot)?2:0});
+ let title=`OT ${r.ot} / Op ${r.operation}\n${r.center} · Segment ${r.segment}\n${r.start} → ${r.finish}\n${h(r.hours)} execution h · ${r.required_workers} workers · ${h(r.person_hours)} person-hours\n${r.period}\n${r.installation_prefix}\n${r.full_location}`;
+ bar.append(sn('title',{},title));bar.addEventListener('mousemove',e=>{let tip=$('tip');tip.textContent=title;tip.style.display='block';tip.style.left=Math.min(e.clientX+14,window.innerWidth-335)+'px';tip.style.top=Math.max(5,Math.min(e.clientY+14,window.innerHeight-135))+'px'});bar.addEventListener('mouseleave',()=>$('tip').style.display='none');bar.addEventListener('click',()=>{$('ot').value=r.ot;$('tip').style.display='none';render()});bar.addEventListener('keydown',e=>{if(e.key==='Enter')bar.dispatchEvent(new Event('click'))});svg.append(bar);
+ if(ww>66){let txt=sn('text',{x:x+4,y:y+15,fill:'white','font-size':10,'pointer-events':'none'},r.ot.slice(-6)+' / '+r.operation);svg.append(txt)}
+ });
+ $('gantt').replaceChildren(svg);
+ let chosen=unique(rows.map(r=>r.ot)).map(id=>{let rs=otGroups.get(id),st=Math.min(...rs.map(r=>r.a)),en=Math.max(...rs.map(r=>r.b));return {st,vals:[id,unique(rs.map(r=>r.operation)).length,unique(rs.map(r=>r.center)).join(', '),new Date(st).toISOString().slice(0,16).replace('T',' '),new Date(en).toISOString().slice(0,16).replace('T',' '),h(sum(rs)),h(ph(rs)),rs.some(r=>r.period==='look-ahead')?'Yes':'No']}}).sort((a,b)=>a.st-b.st);
+ table('orders',['OT','Operations','Work centers','First start','Last finish','Execution hours','Person-hours','Look-ahead'],chosen.map(x=>x.vals));
+ table('detail',['OT','Operation','Center','Installation prefix','Full location','Segment','Start','Finish','Execution hours','Required workers','Person-hours','Period'],rows.sort((a,b)=>a.a-b.a||a.center.localeCompare(b.center)).map(r=>[r.ot,r.operation,r.center,r.installation_prefix,r.full_location,r.segment,r.start,r.finish,h(r.hours),r.required_workers,h(r.person_hours),r.period]));
+}
+function heat(){
+ let dates=Array.from({length:dayCount},(_,i)=>dt(date0+i*day)),g=new Map(loads.map(r=>[r.center+'/'+r.date,r]));
+ let t=$('heat'),thead=el('thead'),tr=el('tr');['Center',...dates.map(d=>d.slice(8)+'/'+d.slice(5,7)),'Total ph'].forEach((v,i)=>{let th=el('th',v);if(i>=22&&i<=dayCount)th.style.background='#ffedc8';tr.append(th)});thead.append(tr);t.append(thead);
+ let colors={UNDER:'#e5e7eb',GREEN:'#dcfce7',ORANGE:'#ffedd5',FORBIDDEN:'#fee2e2',NO_CAPACITY:'#f5f6f8'};
+ let body=el('tbody');centers.forEach(c=>{let tr=el('tr');tr.append(el('td',c));let total=0;dates.forEach(d=>{let r=g.get(c+'/'+d);let td=el('td',r&&r.capacity_hours>0?(100*r.load_rate).toFixed(1)+'%':'—');if(r){total+=r.load_hours;td.style.background=colors[r.zone]||'#fff';td.title=`${r.load_hours} ph load / ${r.capacity_hours} ph effective capacity; ${r.fixed_hours} ph fixed; ${(r.capacity_hours-r.load_hours).toFixed(1)} ph remaining; ${r.zone}`;}tr.append(td)});let end=el('td',h(total));end.className='total';tr.append(end);body.append(tr)});t.append(body);$('scale').textContent='<30% under · 30–50% green (inclusive) · >50–80% orange · >80% forbidden; — no capacity.';
+}
+
+
+function setScope(c,period='0',ot=''){
+  $('center').value=c;$('week').value=period;$('inst').value='';$('ot').value=ot;render();
+}
+for(const c of centers){
+  const rr=data.filter(r=>r.center===c);let b=el('button');b.dataset.center=c;
+  b.append(el('b',c),el('small',`${unique(rr.map(r=>r.ot)).length} OTs · ${h(ph(rr))} ph`));
+  b.addEventListener('click',()=>setScope(c,'all'));$('scopeButtons').append(b);
+}
+$('globalView').addEventListener('click',()=>setScope('','all'));
+$('state').textContent=demo.revised?'Repaired plan · Draft requiring engineer validation':'Initial plan · Simulated availability';
+function link(label,href,parent){let a=el('a',label);a.className='actionlink';a.href=href;parent.append(a);}
+if(demo.revised)link('Back to initial planning','initial.html',$('navLink'));
+function showEvent(){
+  $('eventPanel').hidden=false;$('eventStatus').textContent=demo.revised?'Repair completed · draft':'Installation availability alert';
+  $('eventTitle').textContent=demo.revised?'Replanning results':'Installation is no longer available';
+  $('eventText').textContent=`${demo.installation} · ${demo.date} · available → unavailable. ${demo.affected.length} unstarted OT(s) directly affected: ${demo.affected.join(', ')}. Simulated event, not a live SAP notification.`;
+  $('eventActions').replaceChildren();
+  let focus=el('button','Show affected OT in Gantt');focus.addEventListener('click',()=>{setScope('','all',demo.affected[0]||'');$('gantt').scrollIntoView({behavior:'smooth',block:'center'});});$('eventActions').append(focus);
+  if(demo.revised){
+    let msg=el('p',`Validated repair: ${demo.hardViolations} hard violations · maximum daily load ${(100*demo.maxRate).toFixed(1)}% · ${demo.changes.length} changed OT(s).`);
+    $('eventActions').append(msg);
+    table('eventTable',['OT','Action','Previous start','New start','Previous finish','New finish'],demo.changes.map(r=>[r.ot,r.action,r.old_start||'—',r.new_start||'—',r.old_finish||'—',r.new_finish||'—']));
+    if(!demo.changes.length)$('eventTableWrap').hidden=true;
+  }else{
+    if(demo.hasRevised)link('Open validated replanning draft','replanned.html',$('eventActions'));
+    else $('eventActions').append(el('span','Run the repair command in the terminal, then refresh this page.'));
+    table('eventTable',['Affected OT','Operation','Work center','Old start','Old finish'],demo.affectedRows.map(r=>[r.ot,r.operation,r.center,r.start,r.finish]));
+  }
+  $('eventPanel').scrollIntoView({behavior:'smooth',block:'start'});
+}
+$('notify').addEventListener('click',showEvent);
+if(demo.revised){$('notify').textContent='Show repair results';}
+['week','center','inst'].forEach(id=>$(id).addEventListener('change',render));$('ot').addEventListener('input',render);$('reset').addEventListener('click',()=>{$('week').value='0';$('center').value='';$('inst').value='';$('ot').value='';render()});heat();render();
+</script></body></html>
